@@ -116,9 +116,9 @@ If you find this work useful for your research, please cite:
 ```bibtex
 @article{li2024diffvein3d,
   title={DiffVein3D: Closed-Loop Structure-Guided Diffusion Enhancement and Differentiable 3D Reconstruction for NIR Vein Imaging},
-  author={Li, Feifei and [Co-authors]},
+  author={Haitao Huang, Xiaojun Guo},
   journal={IEEE Transactions on Medical Imaging},
-  year={2024}
+  year={2026}
 }
 ```
 
@@ -136,7 +136,7 @@ This work builds upon:
 
 ## 📧 Contact
 
-- **Author**: Feifei Li
+- **Author**: Haitao Huang
 - **Email**: 3081667968@qq.com
 - **GitHub**: [@ProgrammerDemonKing](https://github.com/ProgrammerDemonKing)
 
