@@ -1,0 +1,37 @@
+# NIR Vein Enhancement and 3D Reconstruction
+# Python 3.10.x recommended
+
+# Deep Learning Framework
+torch>=2.0.0,<2.3.0
+torchvision>=0.15.0,<0.18.0
+torchaudio>=2.0.0,<2.3.0
+
+# Diffusion Models
+diffusers>=0.25.0
+transformers>=4.35.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+
+# Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+imageio>=2.31.0
+
+# Scientific Computing
+numpy>=1.24.0,<2.0.0
+scipy>=1.11.0
+
+# Configuration & Utilities
+pyyaml>=6.0
+tqdm>=4.66.0
+matplotlib>=3.7.0
+tensorboard>=2.15.0
+
+# Optional: 3D Visualization
+# trimesh>=3.23.0
+# plotly>=5.17.0
+
+# Optional: CUDA acceleration (if using GPU)
+# Install separately based on your CUDA version:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
